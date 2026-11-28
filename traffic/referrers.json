@@ -688,5 +688,15 @@
         "uniques": 1
       }
     ]
+  },
+  {
+    "snapshot_date": "2026-11-28",
+    "referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   }
 ]
