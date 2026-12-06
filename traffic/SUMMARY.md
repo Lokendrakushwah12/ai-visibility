@@ -4,19 +4,19 @@ Snapshotted daily because GitHub only retains 14 days.
 
 ## Clones
 
-- **999** total, **636** unique, across 89 recorded days
-- last 14 recorded days: 215 total, 135 unique
-- first recorded: `2026-09-07`, latest: `2026-12-04`
+- **1009** total, **643** unique, across 90 recorded days
+- last 14 recorded days: 187 total, 120 unique
+- first recorded: `2026-09-07`, latest: `2026-12-05`
 
 ## Views
 
-- **111** total, **23** unique, across 89 recorded days
+- **111** total, **23** unique, across 90 recorded days
 - last 14 recorded days: 0 total, 0 unique
-- first recorded: `2026-09-07`, latest: `2026-12-04`
+- first recorded: `2026-09-07`, latest: `2026-12-05`
 
 ## Top referrers (most recent snapshot)
 
-_as of 2026-12-05_
+_as of 2026-12-06_
 
 
 ---
