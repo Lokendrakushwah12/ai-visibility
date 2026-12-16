@@ -791,6 +791,12 @@
   },
   {
     "snapshot_date": "2026-12-16",
-    "referrers": []
+    "referrers": [
+      {
+        "referrer": "github.com",
+        "count": 3,
+        "uniques": 2
+      }
+    ]
   }
 ]
