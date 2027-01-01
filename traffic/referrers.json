@@ -1,15 +1,5 @@
 [
   {
-    "snapshot_date": "2026-10-01",
-    "referrers": [
-      {
-        "referrer": "github.com",
-        "count": 9,
-        "uniques": 3
-      }
-    ]
-  },
-  {
     "snapshot_date": "2026-10-02",
     "referrers": [
       {
@@ -825,6 +815,10 @@
   },
   {
     "snapshot_date": "2026-12-31",
+    "referrers": []
+  },
+  {
+    "snapshot_date": "2027-01-01",
     "referrers": []
   }
 ]
